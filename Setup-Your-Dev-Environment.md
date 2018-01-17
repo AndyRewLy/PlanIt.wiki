@@ -6,4 +6,4 @@
 1. Run `npm install` in the `fullstack_template/static` directory.
 
 **To Install Python3 Dependencies**
-1. run `pip3 install -r requirements.txt` in the `fullstack_template/server` directory.
+1. Run `pip3 install -r requirements.txt` in the `fullstack_template/server` directory.
