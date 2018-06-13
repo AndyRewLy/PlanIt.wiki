@@ -15,15 +15,19 @@ The first two parts should only be done once
 NOTE: Make sure you have activated your virtualenv before installing
 
 **To Install npm Dependencies**
-1. Run `npm install` in the `fullstack_template/static` directory.
+1. Run `npm install` in the `fullstack_template/planit-ui` directory.
 
 **To Install Python3 Dependencies**
 1. Run `pip3 install -r requirements.txt` in the `fullstack_template/server` directory.
-
 
 **Setting up the database**
 1. Go to the directory: `fullstack_template/server`
 2. Run the command `python db_create.py`
 3. Run the command `python db_setup.py`
 
-After you setup your environment and your database, you can run the server by running the command `python server.py` in the directory: `fullstack_template/server`
+After you setup your environment and your database, you can now run the server.
+1. Go to the directory: `fullstack_template/planit-ui`
+2. Run the command `npm run start`
+3. Go to the directory: `fullstack_template/server`
+4. Run the command `python server.py`
+5. Open a browser and go to `localhost:3000`
